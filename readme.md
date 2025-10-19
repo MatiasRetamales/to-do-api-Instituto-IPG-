@@ -9,7 +9,7 @@ Cada tarea tiene los campos: id, titulo, descripcion y completada (true/false).
 git clone https://github.com/MatiasRetamales/to-do-api-Instituto-IPG-.git
 
 # Entrar a la carpeta del proyecto
-cd to-do-list IPG
+cd to-do-api-Instituto-IPG-
 
 # Instalar dependencias
 npm install
